@@ -15,6 +15,11 @@ Here is an example config template showing both Modrinth and direct URL configs:
       "required": false,
       "prompt": "Would you like to apply the Glass Doors resource pack?"
     },
+    "freshanimations": {
+      "modrinth": "https://modrinth.com/resourcepack/fresh-animations",
+      "required": false,
+      "prompt": "Would you like to apply the Fresh Animations resource pack?"
+    },
     "plastic": {
       "url": "https://example.com/plastic_pack.zip",
       "hash": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
